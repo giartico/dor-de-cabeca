@@ -18,7 +18,8 @@ Aplicativo web simples para registrar episódios de dor de cabeça e os remédio
 - **Filtro de período:** últimos 7, 30 ou 90 dias, último ano, todos os registros ou datas escolhidas.
 - **Resumo:** quantidade de episódios, dor média e quantos episódios tiveram remédio.
 - **Gráfico:** quantidade de episódios por grau de dor.
-- **Lista de registros:** data e hora, grau, remédios e comentário, com opção de excluir cada registro.
+- **Lista de registros:** data e hora, grau, remédios e comentário, com opção de **editar** ou excluir cada registro.
+  - **Editar:** toque em **Editar** no registro. O formulário abre já preenchido, para você alterar data e hora, grau, remédios ou comentário. Toque em **Salvar alterações** (ou em **Cancelar edição** para descartar) e o app volta ao relatório.
 
 ### Relatório em PDF
 
